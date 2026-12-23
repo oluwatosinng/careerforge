@@ -2,7 +2,7 @@
 
 **AI-Powered Resume Optimization Platform - Enhanced Edition**
 
-> Transform your job applications in 5 minutes. Achieve 99.99% ATS match, detect red flags, and land more interviews.
+> Transform your job applications in 5 minutes. Improve your ATS keyword match, detect red flags, and prepare stronger applications.
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge)](https://oluwatosin-babatunde.github.io/careerforge)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
@@ -13,7 +13,7 @@
 
 CareerForge is a comprehensive AI-powered job search platform that helps job seekers:
 
-- **Optimize resumes to 99.99% ATS match** in minutes
+- **Optimise resumes for ATS keyword match** in minutes
 - **Smart Job Title Matching** - Auto-adjusts titles to match job postings
 - **Keyword Coverage Map** - Visual analysis of present/missing/enhanced keywords
 - **Auto-Project Selection** - AI picks your most relevant projects automatically
@@ -32,7 +32,7 @@ CareerForge is a comprehensive AI-powered job search platform that helps job see
 ### **Pre-Application Tools**
 
 #### **1. ATS Score Analysis**
-- See your initial score vs optimized score (99.99% target)
+- See your initial score vs optimized score (target score)
 - Identifies exactly what's missing to achieve top-tier match
 - Before/after comparison shows transformation
 
@@ -57,7 +57,7 @@ CareerForge is a comprehensive AI-powered job search platform that helps job see
 - Saves hours of manual customization
 
 #### **5. Resume Optimization**
-- AI rewrites your resume to target 99.99% ATS match
+- AI rewrites your resume to improve ATS keyword coverage
 - Incorporates ALL critical keywords naturally
 - Quantifies achievements with specific metrics
 - Mirrors job description language
@@ -113,7 +113,7 @@ CareerForge is a comprehensive AI-powered job search platform that helps job see
 1. **Paste** job description
 2. **Paste** your current resume
 3. **Click** "Analyze & Optimize"
-4. **Get** 99.99% optimized resume + advanced cover letter
+4. **Get** an optimised resume + advanced cover letter
 5. **Download** both as Word docs
 
 #### **Advanced Flow (Optional):**
@@ -190,7 +190,7 @@ See **[DEPLOYMENT.md](DEPLOYMENT.md)** for complete step-by-step instructions.
 ### **The Solution**
 CareerForge automates the tedious work while maximizing quality:
 - **5 minutes** per application (vs 30-45 minutes manually)
-- **99.99% ATS match** guaranteed (vs 40-70% typical scores)
+- **ATS keyword coverage analysis** with a clear before and after score
 - **Smart automation**: Job title optimization, project selection
 - **Visual insights**: Keyword coverage map shows exactly what changed
 - **Advanced cover letters**: Deep elaboration that stands out
