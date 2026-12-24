@@ -4,7 +4,7 @@
 
 > Transform your job applications in 5 minutes. Improve your ATS keyword match, detect red flags, and prepare stronger applications.
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge)](https://oluwatosin-babatunde.github.io/careerforge)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-blue?style=for-the-badge)](https://oluwatosinng.github.io/careerforge)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 ---
@@ -105,7 +105,7 @@ CareerForge is a comprehensive AI-powered job search platform that helps job see
 
 ## **Demo**
 
-**[Try CareerForge Live](https://oluwatosin-babatunde.github.io/careerforge)**
+**[Try CareerForge Live](https://oluwatosinng.github.io/careerforge)**
 
 ### **How It Works:**
 
@@ -143,7 +143,7 @@ CareerForge is a comprehensive AI-powered job search platform that helps job see
 ## **Installation & Usage**
 
 ### **Option 1: Use Online (Recommended)**
-Simply visit the [live demo](https://oluwatosin-babatunde.github.io/careerforge) - no installation needed!
+Simply visit the [live demo](https://oluwatosinng.github.io/careerforge) - no installation needed!
 
 ### **Option 2: Deploy Your Own**
 
