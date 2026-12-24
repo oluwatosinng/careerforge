@@ -159,7 +159,7 @@ See **[DEPLOYMENT.md](DEPLOYMENT.md)** for complete step-by-step instructions.
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Oluwatosin-Babatunde/careerforge.git
+   git clone https://github.com/oluwatosinng/careerforge.git
    cd careerforge
    ```
 
@@ -258,7 +258,7 @@ Contributions are welcome! Here's how you can help:
 
 CareerForge is part of a collection of AI-powered productivity tools:
 
-- **[InsightForge](https://github.com/Oluwatosin-Babatunde/insightforge)** - AI-powered data analysis platform
+- **[InsightForge](https://github.com/oluwatosinng/insightforge)** - AI-powered data analysis platform
 - **CareerForge** - AI-powered job search platform *(you are here)*
 
 ---
@@ -274,7 +274,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Oluwatosin Agbaakin**
 
 - LinkedIn: [@oluwatosin-agbaakin](https://www.linkedin.com/in/oluwatosin-agbaakin/)
-- GitHub: [@Oluwatosin-Babatunde](https://github.com/Oluwatosin-Babatunde)
+- GitHub: [@oluwatosinng](https://github.com/oluwatosinng)
 
 ---
 
@@ -297,8 +297,8 @@ If CareerForge helped you land an interview or job, please consider giving it a 
 
 Have questions or need help?
 
-- **Issues**: [Open an issue](https://github.com/Oluwatosin-Babatunde/careerforge/issues)
-- **Discussions**: [Join the discussion](https://github.com/Oluwatosin-Babatunde/careerforge/discussions)
+- **Issues**: [Open an issue](https://github.com/oluwatosinng/careerforge/issues)
+- **Discussions**: [Join the discussion](https://github.com/oluwatosinng/careerforge/discussions)
 - **LinkedIn**: [Connect with me](https://www.linkedin.com/in/oluwatosin-agbaakin/)
 
 ---
